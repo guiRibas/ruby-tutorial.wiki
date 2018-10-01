@@ -77,25 +77,25 @@ Q: As in Section 1.3.4.1, arrange for the root route to display the result of th
 
 `A: Routes`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/master/images/1-5-3-Heroku-deployment,-step-two-routes-2.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/1-5-3-Heroku-deployment%2C-step-two-routes-2.png)
 
 `A: Web`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/master/images/1-5-3-Heroku-deployment,-step-two-web-2.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/1-5-3-Heroku-deployment%2C-step-two-web-2.png)
 
 `A: Command`, Ps: We can't omit the **master**. 
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/master/images/1-5-3-Heroku-deployment,-step-two-command-2.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/1-5-3-Heroku-deployment%2C-step-two-command-2.png)
 
 # 1.5.4 Heroku commands
 Q: Run heroku help to see a list of Heroku commands. What is the command to display logs for an app? 
 
 `A: The command to display logs is heroku logs`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/master/images/%201-5-4-Heroku-commands-1.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/%201-5-4-Heroku-commands-1.png)
 
 Q: Use the command identified in the previous exercise to inspect the activity on your application. What was the most recent event? (This command is often useful when debugging production apps.) 
 
 `A: The last log is about my last commit in Heroku.`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/master/images/1-5-4-Heroku-commands-2.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/1-5-4-Heroku-commands-2.png)
