@@ -7,13 +7,13 @@ Q: Confirm that Bitbucket renders the Markdown for the README in Listing 3.3 as 
 
 `A:`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/chapter3/sample_app/app/assets/images/readme-sample-app.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/readme-sample-app.png)
 
 Q: By visiting the root route on the production server, verify that the deployment to Heroku succeeded.
 
 `A:`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/chapter3/sample_app/app/assets/images/heroku-success.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/heroku-success.png)
 
 # 3.2.1 Generated static pages
 
@@ -44,7 +44,7 @@ Q: You may have noticed some repetition in the Static Pages controller test (Lis
 
 `A: Archive -> test/controllers/static_pages_controller_test.rb`
 
-![](https://raw.githubusercontent.com/guiRibas/aps-ruby/chapter3/sample_app/app/assets/images/static-pages-test.png)
+![](https://github.com/guiRibas/ruby-tutorial/blob/master/images/static-pages-test.png)
 
 # 3.4.3 Layouts and embedded Ruby (Refactor)
 
